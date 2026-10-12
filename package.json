@@ -1,29 +1,32 @@
 {
-  "name": "webdomain.dev",
-  "private": true,
-  "scripts": {
-    "build": "turbo run build --filter=./apps/gre",
-    "dev": "turbo run dev --filter=./apps/gre",
-    "lint": "turbo run lint --filter=./apps/gre",
-    "check-types": "turbo run check-types --filter=./apps/gre",
-    "format": "prettier --write \"**/*.{ts,tsx,md}\""
-  },
-  "devDependencies": {
-    "prettier": "3.9.6",
-    "prettier-plugin-tailwindcss": "0.8.1",
-    "turbo": "^2.11.4"
-  },
-  "engines": {
-    "node": ">=24"
-  },
-  "devEngines": {
-    "packageManager": {
-      "name": "bun",
-      "version": "1.4.2"
-    }
-  },
-  "workspaces": [
-    "apps/*",
-    "packages/*"
-  ]
+	"name": "webdomain.dev",
+	"private": true,
+	"scripts": {
+		"build": "turbo run build --filter=./apps/time",
+		"dev": "turbo run dev --filter=./apps/time",
+		"lint": "turbo run lint --filter=./apps/time",
+		"check-types": "turbo run check-types --filter=./apps/time",
+		"format": "prettier --write \"**/*.{ts,tsx,md}\""
+	},
+	"devDependencies": {
+		"prettier": "3.9.6",
+		"prettier-plugin-tailwindcss": "0.8.1",
+		"turbo": "^2.11.4"
+	},
+	"engines": {
+		"node": ">=24"
+	},
+	"devEngines": {
+		"packageManager": {
+			"name": "bun",
+			"version": "1.4.2"
+		}
+	},
+	"workspaces": [
+		"apps/*",
+		"packages/*"
+	],
+	"dependencies": {
+		"motion": "^14.1.0"
+	}
 }
