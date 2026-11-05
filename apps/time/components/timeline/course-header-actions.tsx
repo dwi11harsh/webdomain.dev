@@ -1,7 +1,7 @@
 'use client';
 
 /**
- * StatsCourseHeaderActions
+ * CourseHeaderActions
  *
  * Navigation button bar rendered in the top-right of the course header.
  * Contains:
@@ -12,19 +12,19 @@
  * Marked "use client" because it handles click events.
  */
 
-interface StatsCourseHeaderActionsProps {
+interface CourseHeaderActionsProps {
 	frontierIndex: number;
 	onScrollUp: () => void;
 	onScrollDown: () => void;
 	onJumpToFrontier: () => void;
 }
 
-export const StatsCourseHeaderActions = ({
+export const CourseHeaderActions = ({
 	frontierIndex,
 	onScrollUp,
 	onScrollDown,
 	onJumpToFrontier,
-}: StatsCourseHeaderActionsProps) => {
+}: CourseHeaderActionsProps) => {
 	return (
 		<div className="flex items-center gap-2 shrink-0">
 			<button

@@ -1,19 +1,19 @@
 /**
- * StatsCourseHeader
+ * CourseHeader
  *
- * The top banner section of the stats timeline page.
+ * The top banner section of the course timeline.
  * Displays:
  *   - Live status dot + subject label
  *   - Course title (h1)
  *   - Course subtitle
  *   - Navigation action buttons (scroll up/down, jump to frontier)
  *
- * Pure presentational aside from forwarding callbacks to StatsCourseHeaderActions.
+ * Pure presentational aside from forwarding callbacks to CourseHeaderActions.
  */
 
-import { StatsCourseHeaderActions } from './stats-course-header-actions';
+import { CourseHeaderActions } from './course-header-actions';
 
-interface StatsCourseHeaderProps {
+interface CourseHeaderProps {
 	subject: string;
 	title: string;
 	subtitle: string;
@@ -23,7 +23,7 @@ interface StatsCourseHeaderProps {
 	onJumpToFrontier: () => void;
 }
 
-export const StatsCourseHeader = ({
+export const CourseHeader = ({
 	subject,
 	title,
 	subtitle,
@@ -31,7 +31,7 @@ export const StatsCourseHeader = ({
 	onScrollUp,
 	onScrollDown,
 	onJumpToFrontier,
-}: StatsCourseHeaderProps) => {
+}: CourseHeaderProps) => {
 	return (
 		<div className="w-full max-w-5xl mx-auto px-4 sm:px-6 pt-4 pb-6 flex flex-col md:flex-row md:items-end justify-between gap-4">
 			{/* Course Title Group */}
@@ -54,7 +54,7 @@ export const StatsCourseHeader = ({
 			</div>
 
 			{/* Navigation Action Buttons */}
-			<StatsCourseHeaderActions
+			<CourseHeaderActions
 				frontierIndex={frontierIndex}
 				onScrollUp={onScrollUp}
 				onScrollDown={onScrollDown}

@@ -1,5 +1,5 @@
 /**
- * StatsScrollableTrack
+ * TimelineScrollableTrack
  *
  * The scrollable box that contains:
  *   - Ambient background gradient
@@ -7,15 +7,15 @@
  *   - All TimelineNode milestone rows laid out at chronological y-positions
  *
  * Forwards the scroll container ref and onScroll handler so the parent
- * StatsCourseTimeline can track scroll progress for the scrubber.
+ * CourseTimeline can track scroll progress for the scrubber.
  */
 
 import React from 'react';
 import type { TimelineMilestone } from '@/types';
-import { TimelineNode } from '@/components/timeline/timeline-node';
-import { StatsTimelineLine } from './stats-timeline-line';
+import { TimelineNode } from './timeline-node';
+import { TimelineLine } from './timeline-line';
 
-interface StatsScrollableTrackProps {
+interface TimelineScrollableTrackProps {
 	scrollContainerRef: React.RefObject<HTMLDivElement | null>;
 	onScroll: () => void;
 	milestones: TimelineMilestone[];
@@ -25,7 +25,7 @@ interface StatsScrollableTrackProps {
 	onSelectMilestone: (milestone: TimelineMilestone) => void;
 }
 
-export const StatsScrollableTrack = ({
+export const TimelineScrollableTrack = ({
 	scrollContainerRef,
 	onScroll,
 	milestones,
@@ -33,7 +33,7 @@ export const StatsScrollableTrack = ({
 	totalTrackHeight,
 	frontierIndex,
 	onSelectMilestone,
-}: StatsScrollableTrackProps) => {
+}: TimelineScrollableTrackProps) => {
 	const startY = (yPositions[0] ?? 40) + 12;
 	const coveredEndY =
 		frontierIndex >= 0 ? (yPositions[frontierIndex] ?? 40) + 12 : startY;
@@ -53,7 +53,7 @@ export const StatsScrollableTrack = ({
 				style={{ height: `${totalTrackHeight}px` }}
 				className="relative w-full"
 			>
-				<StatsTimelineLine
+				<TimelineLine
 					startY={startY}
 					coveredEndY={coveredEndY}
 					lastY={lastY}

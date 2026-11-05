@@ -1,5 +1,5 @@
 /**
- * StatsTimelineLine
+ * TimelineLine
  *
  * Renders the two vertical line segments inside the scrollable track:
  *   1. Covered segment — radiant emerald gradient with glow
@@ -9,7 +9,7 @@
  * Pure presentational — no state or event handlers.
  */
 
-interface StatsTimelineLineProps {
+interface TimelineLineProps {
 	/** Absolute y-px where the first milestone dot sits */
 	startY: number;
 	/** Absolute y-px where the last covered milestone dot sits */
@@ -18,11 +18,11 @@ interface StatsTimelineLineProps {
 	lastY: number;
 }
 
-export const StatsTimelineLine = ({
+export const TimelineLine = ({
 	startY,
 	coveredEndY,
 	lastY,
-}: StatsTimelineLineProps) => {
+}: TimelineLineProps) => {
 	return (
 		/* Mobile: 80px year col + 16px dot center = 96px; Desktop: 112px + 20px = 132px */
 		<div className="absolute left-[96px] sm:left-[132px] -translate-x-1/2 top-0 bottom-0 pointer-events-none">

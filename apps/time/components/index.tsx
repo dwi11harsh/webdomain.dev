@@ -1,1 +1,1 @@
-export * from './course-banner';
+export * from './timeline';
