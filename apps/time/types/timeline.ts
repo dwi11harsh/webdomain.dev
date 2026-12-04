@@ -2,7 +2,7 @@
  * Milestone status indicating whether a topic has been completed in the course or is upcoming.
  * The UI renders this purely through color gradation and glow styling (no explicit text).
  */
-export type MilestoneStatus = 'covered' | 'upcoming';
+export type MilestoneStatus = "covered" | "upcoming";
 
 /**
  * Historical discoverer or scientist behind the discovery.

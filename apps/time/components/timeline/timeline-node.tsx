@@ -84,7 +84,9 @@ export const TimelineNode: React.FC<TimelineNodeProps> = ({
             whileTap={{ scale: 0.94 }}
             transition={{ type: "spring", stiffness: 400, damping: 20 }}
             className={`relative z-20 w-6 h-6 rounded-full flex items-center justify-center bg-zinc-950 border-2 border-emerald-400 transition-colors shadow-[0_0_15px_rgba(16,185,129,0.6)] cursor-pointer focus:outline-none ${
-              isFrontier ? "ring-4 ring-emerald-500/40" : "hover:border-teal-300"
+              isFrontier
+                ? "ring-4 ring-emerald-500/40"
+                : "hover:border-teal-300"
             }`}
             aria-label={`${milestone.title} (${milestone.year})`}
           >

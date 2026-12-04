@@ -1,10 +1,10 @@
-import { Cascadia_Code } from 'next/font/google';
-import { statisticsCourseTimeline } from '@/data/stats';
-import { CourseTimeline } from '@/components/timeline';
+import { Cascadia_Code } from "next/font/google";
+import { statisticsCourseTimeline } from "@/data/stats";
+import { CourseTimeline } from "@/components/timeline";
 
 const cascadiaCode = Cascadia_Code({
-	subsets: ['latin'],
-	display: 'swap',
+  subsets: ["latin"],
+  display: "swap",
 });
 
 /**
@@ -15,15 +15,15 @@ const cascadiaCode = Cascadia_Code({
  * renders CourseTimeline.
  */
 const StatsPage = () => {
-	return (
-		<main
-			className={`${cascadiaCode.className} min-h-screen bg-zinc-950 text-zinc-100 flex flex-col justify-center py-12 px-4 sm:px-6 lg:px-8 selection:bg-emerald-500 selection:text-white`}
-		>
-			<div className="w-full max-w-7xl mx-auto flex flex-col gap-8">
-				<CourseTimeline data={statisticsCourseTimeline} />
-			</div>
-		</main>
-	);
+  return (
+    <main
+      className={`${cascadiaCode.className} min-h-screen bg-zinc-950 text-zinc-100 flex flex-col justify-center py-12 px-4 sm:px-6 lg:px-8 selection:bg-emerald-500 selection:text-white`}
+    >
+      <div className="w-full max-w-7xl mx-auto flex flex-col gap-8">
+        <CourseTimeline data={statisticsCourseTimeline} />
+      </div>
+    </main>
+  );
 };
 
 export default StatsPage;

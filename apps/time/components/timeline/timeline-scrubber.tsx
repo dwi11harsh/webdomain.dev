@@ -30,7 +30,10 @@ export const TimelineScrubber: React.FC<TimelineScrubberProps> = ({
       lastCoveredYear = m.year;
     }
   }
-  const coveredRatio = Math.min(1, Math.max(0, (lastCoveredYear - minYear) / totalYears));
+  const coveredRatio = Math.min(
+    1,
+    Math.max(0, (lastCoveredYear - minYear) / totalYears),
+  );
 
   const handleTrackClick = (e: React.MouseEvent<HTMLDivElement>) => {
     const rect = e.currentTarget.getBoundingClientRect();
